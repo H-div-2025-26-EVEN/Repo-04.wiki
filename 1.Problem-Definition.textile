@@ -37,7 +37,7 @@ Due to the increasing demand for braided products such as ropes, cords, or decor
                           Table 3: Objectives identified
 
 | Sl. No | Objectives |
-|:------:|------------|
+
 | 1 | The machine should produce uniform and consistent braiding patterns |
 | 2 | The system should reduce manual effort and improve productivity |
 | 3 | The machine should be easy and convenient to operate |
@@ -52,7 +52,7 @@ Design a semi-automatic braiding machine that performs the function of holding, 
                              Table 4: Identified Constraints
 
 | Sl. No | Constraints |
-|:------:|-------------|
+
 | 1 | Volume not exceeding 1.5 cubic feet |
 | 2 | Total manufacturing cost should not exceed ₹4000 |
 | 3 | At least one complete braid per minute |
@@ -67,7 +67,7 @@ Design a semi-automatic braiding machine that performs the function of holding, 
           Table 5: Identified Functions
 
 | Sl. No | Functions                                                                       |
-| ------ | ------------------------------------------------------------------------------- |
+
 | 1      | The machine should hold and guide multiple strands properly for braiding.       |
 | 2      | The system should interlace or rotate strands to form a uniform braid pattern.  |
 | 3      | The machine should maintain constant speed to achieve required production rate. |
