@@ -4,10 +4,27 @@ Due to the increasing demand for braided products such as ropes, cords, or decor
 1.1 Question and answer:
 
                      Table 1: Questions and answers
-Sl.No	Questions	Answer	Objective/Function/Constraint
-
-1
-2
+| Q.No | Question | Answer | Objective | Function | Constraint |
+| 1 | What is the primary goal of the machine? | To produce uniform, high-quality braids with minimal manual effort. | ✓ |  |  |
+| 2 | What is the maximum development budget? | Total cost must not exceed Rs. 5000. |  |  | ✓ |
+| 3 | What size limitation must be followed? | The machine volume should be within 1.5 cubic feet. |  |  | ✓ |
+| 4 | How many bobbins should be supported? | The system should accommodate 3 to 8 bobbins. |  | ✓ |  |
+| 5 | Should thread tension be adjustable? | Adjustable tension mechanism must be provided. |  | ✓ |  |
+| 6 | What is the required operating time? | The machine should run continuously for at least 5 hours. |  | ✓ |  |
+| 7 | What if a thread breaks during operation? | The system must stop automatically and alert the user. |  | ✓ |  |
+| 8 | What if threads are tangled? | Tangling detection should trigger a warning signal. |  | ✓ |  |
+| 9 | Can the machine start without proper loading? | It must not operate unless threads are correctly loaded. |  |  | ✓ |
+|10 | How will speed be controlled? | Variable speed control option should be provided. |  | ✓ |  |
+|11 | Why should the machine be portable? | To allow easy transportation and storage. | ✓ |  |  |
+|12 | What finishing quality is expected? | Braids must be neat, consistent, and properly tightened. | ✓ |  |  |
+|13 | Should the system be user-friendly? | Controls must be simple for beginners to operate. | ✓ |  |  |
+|14 | What power source will be used? | The machine should operate on standard 230V AC supply. |  |  | ✓ |
+|15 | Should noise level be considered? | Noise generated should be minimal during operation. | ✓ |  |  |
+|16 | Is maintenance important? | The design should allow easy cleaning and part replacement. | ✓ |  |  |
+|17 | What materials should be used? | Components must be durable and corrosion-resistant. |  |  | ✓ |
+|18 | Should safety features be included? | Protective covers must be provided for moving parts. |  |  | ✓ |
+|19 | Is energy efficiency required? | The system should consume low electrical power. | ✓ |  |  |
+|20 | Should production rate be defined? | The machine should produce a fixed length of braid per minute. |  | ✓ |  |
 
 
 1.2 Basic Survey and requirements
