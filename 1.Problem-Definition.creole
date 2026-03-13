@@ -1,7 +1,7 @@
-Need Statement:
+# Need Statement:
 Due to the increasing demand for braided products such as ropes, cords, or decorative braids, there is a need for a braiding machine to automate the braiding process. The machine should interlace multiple threads efficiently and uniformly.
 
-1.1 Question and answer:
+# 1.1 Question and answer:
 
                            Table 1: Questions and answers
 | Q.No | Question | Answer | Objective | Function | Constraint |
