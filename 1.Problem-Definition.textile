@@ -5,16 +5,9 @@ Due to the increasing demand for braided products such as ropes, cords, or decor
 
                      Table 1: Questions and answers
 Sl.No	Questions	Answer	Objective/Function/Constraint
-1	Should the machine be automatic or manual?	The machine should be semi-automatic	Objective
-2	Machine should be fixed or portable?	The machine should be portable	Objective
-3	What should be the maximum weight of the machine?	Less than 3 kg	Constraint
-4	What should be the size of the machine?	Dimensions: 1.5 ft × 1.5 ft × 1.5 ft	Constraint
-5	How many braids should be produced per minute?	At least one braid per minute	Constraint
-6	What type of material should be used for braiding?	Threads, yarn, or nylon cords	Constraint
-7	Should the machine be user friendly?	Yes	Objective
-8	What other features are expected?	Should maintain uniform braiding, have safety protection, and an indicator to show process completion	Function
-9	How much can the machine cost?	Try to keep it within ₹4000	Constraint
 
+1
+2
 
 
 1.2 Basic Survey and requirements
