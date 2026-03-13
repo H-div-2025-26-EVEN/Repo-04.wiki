@@ -3,7 +3,7 @@ Due to the increasing demand for braided products such as ropes, cords, or decor
 
 1.1 Question and answer:
 
-                     Table 1: Questions and answers
+                           Table 1: Questions and answers
 | Q.No | Question | Answer | Objective | Function | Constraint |
 | 1 | What is the primary goal of the machine? | To produce uniform, high-quality braids with minimal manual effort. | ✓ |  |  |
 | 2 | What is the maximum development budget? | Total cost must not exceed Rs. 5000. |  |  | ✓ |
@@ -29,19 +29,35 @@ Due to the increasing demand for braided products such as ropes, cords, or decor
 
 1.2 Basic Survey and requirements
 
-              Table 2: Observation from a literature survey
+                       Table 2: Observation from a literature survey
 
 
 1.3 Identifying Client's Objectives
 
-            Table 3: Objectives identified
+                          Table 3: Objectives identified
+
+| Sl. No | Objectives |
+|:------:|------------|
+| 1 | The machine should produce uniform and consistent braiding patterns |
+| 2 | The system should reduce manual effort and improve productivity |
+| 3 | The machine should be easy and convenient to operate |
+| 4 | The design should ensure safe and reliable performance |
+
 
 Problem definition version 1.1 :-
 Design a semi-automatic braiding machine that performs the function of holding, guiding, and interlacing multiple strands such as hair, threads, or wires to produce a uniform braid pattern with minimal human interventions. The primary objectives of the system are to achieve uniform braid quality, improve productivity, reduce operator fatigue, and ensure user-friendly and safe operation.
 
 1.4 Identify constraints
 
-      Table 4: Identified Constraints
+                             Table 4: Identified Constraints
+
+| Sl. No | Constraints |
+|:------:|-------------|
+| 1 | Volume not exceeding 1.5 cubic feet |
+| 2 | Total manufacturing cost should not exceed ₹4000 |
+| 3 | At least one complete braid per minute |
+| 4 | Operate continuously for a minimum of 3 hours without interruption |
+| 5 | Automatically stop if the strands become tangled or if any fault occurs |
 
 Problem definition version 1.2 
 Design a semi-automatic braiding machine that performs the function of holding, guiding, and interlacing multiple strands such as hair, threads, or wires to produce a uniform braid pattern with minimal human interventions. The primary objectives of the system are to achieve uniform braid quality, improve productivity, reduce operator fatigue, and ensure user-friendly and safe operation. These objectives must be achieved while satisfying constraints such as limiting the machine volume to within 1.5 cubic feet, restricting the manufacturing cost to ₹4000, and ensuring a minimum production rate of one braid per minute.
@@ -61,4 +77,4 @@ Design a semi-automatic braiding machine that performs the function of holding, 
 
 
 Problem definition version 1.3 :-
-To design a semi-automatic braiding machine that performs the function of holding, guiding, and interlacing multiple strands such as hair, threads, or wires to produce a uniform braid pattern with minimal human interventions. The primary objectives of the system are to achieve uniform braid quality, improve productivity, reduce operator fatigue, and ensure user-friendly and safe operation. These objectives must be achieved while satisfying constraints such as limiting the machine volume to within 1.5 cubic feet, restricting the manufacturing cost to ₹4000, and ensuring a minimum production rate of one braid per minute. The machine should maintain a consistent operating speed to achieve efficient braiding performance and must be capable of detecting tangling or operational faults and stopping automatically to ensure safety. It should also provide a completion indication through a buzzer or light signal and support continuous operation for at least three hours.
+Design a semi-automatic braiding machine that performs the function of holding, guiding, and interlacing multiple strands such as hair, threads, or wires to produce a uniform braid pattern with minimal human interventions. The primary objectives of the system are to achieve uniform braid quality, improve productivity, reduce operator fatigue, and ensure user-friendly and safe operation. These objectives must be achieved while satisfying constraints such as limiting the machine volume to within 1.5 cubic feet, restricting the manufacturing cost to ₹4000, and ensuring a minimum production rate of one braid per minute. The machine should maintain a consistent operating speed to achieve efficient braiding performance and must be capable of detecting tangling or operational faults and stopping automatically to ensure safety. It should also provide a completion indication through a buzzer or light signal and support continuous operation for at least three hours.
